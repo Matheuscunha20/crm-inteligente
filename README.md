@@ -21,3 +21,11 @@ Sistema web de gerenciamento de relacionamento com clientes para pequenas e méd
     dotnet build
     dotnet test
     
+---
+
+## Autor
+
+**Matheus Pereira da Silva Cunha**
+Estudante de Engenharia de Computação (UNIVESP) · [GenesisTec](https://www.genesistec.dev.br)
+
+[LinkedIn](https://linkedin.com/in/matheus-cunha-dev) · [GitHub](https://github.com/Matheuscunha20)
