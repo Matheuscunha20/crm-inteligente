@@ -26,6 +26,6 @@ Sistema web de gerenciamento de relacionamento com clientes para pequenas e méd
 ## Autor
 
 **Matheus Pereira da Silva Cunha**
-Estudante de Engenharia de Computação (UNIVESP) · [GenesisTec](https://www.genesistec.dev.br)
+Tecnólogo em TI (UNIVESP) · MBA em Engenharia de Software (USP/ESALQ) · [GenesisTec](https://www.genesistec.dev.br)
 
-[LinkedIn](https://linkedin.com/in/matheus-cunha-dev) · [GitHub](https://github.com/Matheuscunha20)
+[LinkedIn](https://www.linkedin.com/in/matheus-cunha-275492160) · [GitHub](https://github.com/Matheuscunha20)
